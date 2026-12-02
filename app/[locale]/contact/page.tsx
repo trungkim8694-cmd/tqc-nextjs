@@ -196,12 +196,12 @@ export default function ContactPage() {
                               : "日本最大級の法人企業データベース開発・運営："}
                           </span>
                           <a 
-                            href="https://kigyoulist.com" 
+                            href="https://kigyoulist.com/ja" 
                             target="_blank" 
                             rel="noopener" 
                             className="text-blue-700 hover:underline font-bold inline-flex items-center gap-1 ml-1"
                           >
-                            <span>Kigyou-list (https://kigyoulist.com)</span>
+                            <span>Kigyou-list (https://kigyoulist.com/ja)</span>
                             <ExternalLink size={12} />
                           </a>
                         </div>

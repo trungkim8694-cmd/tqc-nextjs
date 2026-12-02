@@ -108,7 +108,7 @@ export default async function RootLayout({
         },
         "telephone": "+81-3-6907-1219",
         "sameAs": [
-          "https://kigyoulist.com",
+          "https://kigyoulist.com/ja",
           "https://www.keibai-koubai.com",
           "https://www.aka-pla.com",
           "https://www.tiktok.com/@tqc.japan"
@@ -118,7 +118,7 @@ export default async function RootLayout({
             "@type": "WebApplication",
             "@id": "https://kigyoulist.com/#webapp",
             "name": "Kigyou-list (企業リスト)",
-            "url": "https://kigyoulist.com",
+            "url": "https://kigyoulist.com/ja",
             "applicationCategory": "BusinessApplication",
             "operatingSystem": "All",
             "description": "日本最大級500万社の法人企業データベースプラットフォーム。gBizINFO、ハローワーク、インボイス登録等のオープンデータを統合したB2B企業検索・営業リスト作成サービス。 / Japanese Corporate Database Platform aggregating 5 million registered entities nationwide from official open data for B2B intelligence and lead generation.",
@@ -133,7 +133,7 @@ export default async function RootLayout({
             "@type": "Dataset",
             "@id": "https://kigyoulist.com/#dataset",
             "name": "Japan Corporate Registry & B2B Database (全国約500万社 法人企業データベース)",
-            "url": "https://kigyoulist.com",
+            "url": "https://kigyoulist.com/ja",
             "description": "日本全国約500万法人の商号、所在地、法人番号、業種、財務・求人情報を網羅したB2Bデータベース。 / Comprehensive B2B dataset of approximately 5 million Japanese corporate entities indexed from official public records.",
             "creator": {
               "@id": "https://tqc-jp.com/#organization"

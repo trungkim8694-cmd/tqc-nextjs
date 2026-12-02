@@ -43,7 +43,7 @@ export default async function KigyoulistPage({
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="https://kigyoulist.com"
+                  href="https://kigyoulist.com/ja"
                   target="_blank"
                   rel="noopener"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-xs transition-colors"
@@ -99,7 +99,7 @@ export default async function KigyoulistPage({
           <p className="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">
             {t("p1")}{" "}
             <a
-              href="https://kigyoulist.com"
+              href="https://kigyoulist.com/ja"
               target="_blank"
               rel="noopener"
               className="text-blue-700 font-bold hover:underline mx-1"
@@ -148,7 +148,7 @@ export default async function KigyoulistPage({
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed mb-6">
               {t("p3")}{" "}
               <a
-                href="https://kigyoulist.com"
+                href="https://kigyoulist.com/ja"
                 target="_blank"
                 rel="noopener"
                 className="text-blue-700 font-bold hover:underline mx-1"
@@ -201,11 +201,90 @@ export default async function KigyoulistPage({
               </div>
             </div>
 
+            {/* Direct Dofollow Directory to Kigyou-list Flagship Data Hubs */}
+            <div className="mb-8 bg-slate-50 border border-slate-200 rounded-lg p-5">
+              <h3 className="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
+                <Database size={16} className="text-blue-700" />
+                <span>
+                  {locale === "vi"
+                    ? "Truy cập trực tiếp các trung tâm dữ liệu chuyên sâu trên Kigyou-list"
+                    : locale === "en"
+                    ? "Direct Access to Kigyou-list Core Public Data Hubs"
+                    : "Kigyou-list 主要公開データハブ・専門ページ一覧"}
+                </span>
+              </h3>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
+                {[
+                  {
+                    href: "https://kigyoulist.com/ja/status/bankruptcies",
+                    titleJa: "全国倒産・破産・解散企業速報",
+                    titleEn: "Japan Bankruptcies & Closures",
+                    titleVi: "Danh sách phá sản & giải thể toàn quốc",
+                    subJa: "官報・国税庁データに基づく最新の与信リスク監視",
+                    subEn: "Real-time credit risk tracking from NTA records",
+                    subVi: "Theo dõi rủi ro tín dụng từ dữ liệu Quốc thuế",
+                  },
+                  {
+                    href: "https://kigyoulist.com/ja/changes/relocation",
+                    titleJa: "本社移転・所在地変更速報",
+                    titleEn: "Head Office Relocations Feed",
+                    titleVi: "Biến động chuyển trụ sở doanh nghiệp",
+                    subJa: "成長企業・オフィス拡張に伴うB2B営業シグナル",
+                    subEn: "High-intent sales signals from corporate moves",
+                    subVi: "Tín hiệu bán hàng B2B từ doanh nghiệp mở rộng",
+                  },
+                  {
+                    href: "https://kigyoulist.com/ja/area/13",
+                    titleJa: "東京都の企業一覧・法人DB",
+                    titleEn: "Tokyo Corporate Directory",
+                    titleVi: "Danh bạ doanh nghiệp Tokyo",
+                    subJa: "東京23区・多摩地域の法人番号・連絡先・業種検索",
+                    subEn: "Search registered corporations across Tokyo",
+                    subVi: "Tra cứu pháp nhân & liên hệ toàn khu vực Tokyo",
+                  },
+                  {
+                    href: "https://kigyoulist.com/ja/invoice",
+                    titleJa: "インボイス登録番号 一括照会",
+                    titleEn: "NTA Invoice Bulk Verification",
+                    titleVi: "Đối soát mã hóa đơn Invoice hàng loạt",
+                    subJa: "国税庁Web-API直結・T番号の有効性・失効チェック",
+                    subEn: "Validate T-numbers directly via NTA Web-API",
+                    subVi: "Xác minh trực tiếp T-Number qua Web-API Quốc thuế",
+                  },
+                  {
+                    href: "https://kigyoulist.com/ja/guide/ai-sales-list",
+                    titleJa: "営業リスト作成・AI活用ガイド",
+                    titleEn: "B2B Sales List & AI Guide",
+                    titleVi: "Cẩm nang tạo danh sách bán hàng B2B",
+                    subJa: "法人営業の成約率を高める最新リスト抽出ノウハウ",
+                    subEn: "Best practices for data-driven B2B prospecting",
+                    subVi: "Chiến lược khai thác dữ liệu doanh nghiệp Nhật Bản",
+                  },
+                ].map((hub) => (
+                  <a
+                    key={hub.href}
+                    href={hub.href}
+                    target="_blank"
+                    rel="noopener"
+                    className="group p-3 rounded-md bg-white border border-slate-200 hover:border-blue-400 transition-colors flex flex-col justify-between gap-1"
+                  >
+                    <div className="flex items-center justify-between gap-1.5 font-bold text-slate-900 group-hover:text-blue-700">
+                      <span>{locale === "vi" ? hub.titleVi : locale === "en" ? hub.titleEn : hub.titleJa}</span>
+                      <ExternalLink size={12} className="text-slate-400 group-hover:text-blue-600 shrink-0" />
+                    </div>
+                    <p className="text-[11px] text-slate-500 leading-snug">
+                      {locale === "vi" ? hub.subVi : locale === "en" ? hub.subEn : hub.subJa}
+                    </p>
+                  </a>
+                ))}
+              </div>
+            </div>
+
             <div className="bg-blue-50/70 border-l-4 border-blue-700 p-5 rounded-r-lg">
               <h4 className="font-bold text-slate-900 text-sm mb-1.5">{t("boxTitle")}</h4>
               <p className="text-xs text-slate-700 mb-4 leading-relaxed">{t("boxDesc")}</p>
               <a
-                href="https://kigyoulist.com"
+                href="https://kigyoulist.com/ja"
                 target="_blank"
                 rel="noopener"
                 className="inline-flex items-center gap-1.5 bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs py-2.5 px-5 rounded-md transition-colors"
@@ -229,7 +308,7 @@ export default async function KigyoulistPage({
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <a
-              href="https://kigyoulist.com"
+              href="https://kigyoulist.com/ja"
               target="_blank"
               rel="noopener"
               className="inline-flex items-center gap-2 px-8 py-3.5 rounded-md bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-xs transition-colors"

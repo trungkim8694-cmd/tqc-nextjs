@@ -361,7 +361,7 @@ export default function TQCHomepage() {
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
                 {t("kigyoulist.desc1")}
                 <a
-                  href="https://kigyoulist.com"
+                  href="https://kigyoulist.com/ja"
                   target="_blank"
                   rel="noopener"
                   className="text-blue-700 font-bold hover:underline mx-1"
@@ -373,7 +373,7 @@ export default function TQCHomepage() {
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="https://kigyoulist.com"
+                  href="https://kigyoulist.com/ja"
                   target="_blank"
                   rel="noopener"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-xs transition-colors"
@@ -387,6 +387,62 @@ export default function TQCHomepage() {
                 >
                   {t("keibai.btn2")}
                 </Link>
+              </div>
+
+              {/* Direct Dofollow Links to Kigyou-list Core Public Data Hubs */}
+              <div className="pt-4 border-t border-slate-200/80">
+                <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-2.5">
+                  {locale === "vi"
+                    ? "Các chuyên mục dữ liệu chính trên Kigyou-list"
+                    : locale === "en"
+                    ? "Featured Public Data Hubs on Kigyou-list"
+                    : "Kigyou-list 主要公開データハブ"}
+                </p>
+                <div className="flex flex-wrap gap-2 text-xs">
+                  {[
+                    {
+                      href: "https://kigyoulist.com/ja/status/bankruptcies",
+                      ja: "全国倒産・破産企業速報",
+                      en: "Bankruptcies & Closures",
+                      vi: "Cảnh báo phá sản & giải thể",
+                    },
+                    {
+                      href: "https://kigyoulist.com/ja/changes/relocation",
+                      ja: "本社移転・所在地変更速報",
+                      en: "Head Office Relocations",
+                      vi: "Biến động chuyển trụ sở",
+                    },
+                    {
+                      href: "https://kigyoulist.com/ja/area/13",
+                      ja: "東京都の企業一覧",
+                      en: "Tokyo Corporate Directory",
+                      vi: "Danh bạ doanh nghiệp Tokyo",
+                    },
+                    {
+                      href: "https://kigyoulist.com/ja/invoice",
+                      ja: "インボイス一括照会",
+                      en: "NTA Invoice Bulk Checker",
+                      vi: "Tra cứu Invoice hàng loạt",
+                    },
+                    {
+                      href: "https://kigyoulist.com/ja/guide/ai-sales-list",
+                      ja: "B2B営業リスト活用ガイド",
+                      en: "B2B Sales List Guide",
+                      vi: "Hướng dẫn lập danh sách B2B",
+                    },
+                  ].map((hub) => (
+                    <a
+                      key={hub.href}
+                      href={hub.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md bg-white border border-slate-200 text-slate-700 hover:border-blue-400 hover:text-blue-700 font-medium transition-colors shadow-2xs"
+                    >
+                      <span>{locale === "vi" ? hub.vi : locale === "en" ? hub.en : hub.ja}</span>
+                      <ExternalLink size={11} className="text-slate-400 shrink-0" />
+                    </a>
+                  ))}
+                </div>
               </div>
             </div>
 
