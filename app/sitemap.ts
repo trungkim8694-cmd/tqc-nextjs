@@ -19,7 +19,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const page of pages) {
     for (const locale of locales) {
-      const url = `${baseUrl}${locale}${page}`;
+      // Root "/" serves Japanese homepage directly (200 OK); Japanese subpages live at "/ja/*" (200 OK)
+      // Avoid listing non-prefixed Japanese subpages like "/kigyoulist" which 301 redirect to "/ja/kigyoulist"
+      const effectiveLocale = locale === '' && page !== '' ? '/ja' : locale;
+      const url = page === '' && effectiveLocale === '' ? `${baseUrl}/` : `${baseUrl}${effectiveLocale}${page}`;
       sitemapEntries.push({
         url,
         lastModified: currentDate,
