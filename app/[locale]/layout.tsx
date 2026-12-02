@@ -134,6 +134,8 @@ export default async function RootLayout({
             "@id": "https://kigyoulist.com/#dataset",
             "name": "Japan Corporate Registry & B2B Database (全国約500万社 法人企業データベース)",
             "url": "https://kigyoulist.com/ja",
+            "license": "https://kigyoulist.com/ja/terms",
+            "isAccessibleForFree": true,
             "description": "日本全国約500万法人の商号、所在地、法人番号、業種、財務・求人情報を網羅したB2Bデータベース。 / Comprehensive B2B dataset of approximately 5 million Japanese corporate entities indexed from official public records.",
             "creator": {
               "@id": "https://tqc-jp.com/#organization"
