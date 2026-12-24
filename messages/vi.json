@@ -39,7 +39,7 @@
     "hours": "Giờ làm việc",
     "hoursVal": "9:00 - 18:00 (Nghỉ thứ 4 & Chủ nhật)",
     "business": "Nội dung kinh doanh",
-    "businessVal": "1. Phát triển và vận hành nền tảng Cơ sở dữ liệu doanh nghiệp Nhật Bản Kigyou-list (https://kigyoulist.com), tổng hợp dữ liệu của khoảng 5 triệu pháp nhân trên toàn quốc từ các nguồn mở chính thống (gBizINFO, Hello Work, dữ liệu đăng ký hóa đơn Invoice...), hỗ trợ tìm kiếm B2B, xuất danh sách khách hàng và tự động hóa tiếp cận doanh nghiệp\n2. Môi giới và quản lý bất động sản tại Nhật Bản dành cho người nước ngoài (T-Homes)\n3. Tư vấn, thẩm định pháp lý và hỗ trợ đấu thầu Bất động sản Đấu giá Tòa án & Công trường Nhật Bản (Keibai-Koubai)\n4. Xây dựng và kết nối Chuỗi cung ứng B2B thương mại Việt Nam - Nhật Bản (Aka-pla)"
+    "businessVal": "1. Phát triển và vận hành nền tảng Cơ sở dữ liệu doanh nghiệp Nhật Bản Kigyou-list (https://kigyoulist.com), tổng hợp dữ liệu của khoảng 5 triệu pháp nhân trên toàn quốc từ các nguồn mở chính thống (gBizINFO, Hello Work, dữ liệu đăng ký hóa đơn Invoice...), hỗ trợ tìm kiếm B2B, xuất danh sách khách hàng và tự động hóa tiếp cận doanh nghiệp\n2. Môi giới và quản lý bất động sản tại Nhật Bản dành cho người nước ngoài (T-Homes)\n3. Tư vấn, thẩm định pháp lý và hỗ trợ đấu thầu Bất động sản Đấu giá Tòa án & Công trường Nhật Bản (Keibai-Koubai)\n4. Xây dựng và kết nối Chuỗi cung ứng B2B thương mại Việt Nam - Nhật Bản (Aka-pla)\n5. Vận hành Văn phòng hỗ trợ tại Nhật Bản & Cổng dữ liệu thống kê VN IKUSEI (https://vietnam-ikuseishuro.com) cho chế độ Ikusei Shuro (hiệu lực 04/2027, 15 lĩnh vực ưu tiên), phối hợp cùng trung tâm đào tạo tại TP.HCM phục vụ các tổ chức giám sát hỗ trợ (監理支援機関)"
   },
   "ContactPage": {
     "title": "CONTACT US",
@@ -118,6 +118,17 @@
       "btn1": "Truy cập Aka-pla",
       "btn2": "Xem chi tiết dịch vụ",
       "floatingBadge": "GLOBAL B2B"
+    },
+    "vnikusei": {
+      "badge": "Chế độ Ikusei Shuro 15 ngành (04/2027) • Đầu mối Nhật-Việt",
+      "title1": "Dành cho tổ chức 監理支援機関",
+      "title2": "Cổng Hỗ trợ & Dữ liệu Ikusei Shuro Việt Nam",
+      "title3": "Liên kết đào tạo TP.HCM • CV chuẩn A4 • Thống kê 47 tỉnh thành",
+      "desc1": "Được TQC株式会社 vận hành với vai trò văn phòng hỗ trợ tại Nhật Bản cho chế độ Ikusei Shuro (15 ngành ưu tiên, hiệu lực 04/2027), ",
+      "desc2": "VN IKUSEI (Cổng Ikusei Shuro Việt Nam)",
+      "desc3": " phối hợp cùng trung tâm đào tạo tại TP.HCM cung cấp cho các tổ chức 監理支援機関 danh mục hồ sơ ứng viên CV chuẩn Nhật khổ A4 (hỗ trợ in hàng loạt), yêu cầu video tự giới thiệu riêng lẻ và báo cáo thống kê lương - nhu cầu thực tế tại 47 tỉnh thành.",
+      "btn1": "Truy cập VN IKUSEI",
+      "btn2": "Liên hệ"
     },
     "testimonials": {
       "title": "Đánh giá của Khách hàng",

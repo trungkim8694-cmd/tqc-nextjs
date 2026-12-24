@@ -21,6 +21,7 @@ import {
   Phone,
   Mail,
   CheckCircle2,
+  Users,
 } from "lucide-react";
 
 import "swiper/css";
@@ -535,6 +536,123 @@ export default function TQCHomepage() {
                     <CheckCircle2 size={14} /> 日越直結・工場直接調達＆品質検品
                   </span>
                   <span className="font-mono text-slate-400">aka-pla.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* --- 5. VN IKUSEI (IKUSEI SHURO SUPPORT & DATA PORTAL) SECTION --- */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-white text-slate-800 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-12 gap-10 items-center">
+            <div className="md:col-span-6 md:order-2 space-y-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-blue-50 text-blue-800 text-xs font-bold border border-blue-200">
+                <Users size={14} className="text-blue-700" />
+                <span>CORE PILLAR 05 • IKUSEI SHURO PORTAL</span>
+              </div>
+
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                {t("vnikusei.title1")}{" "}
+                <span className="text-blue-700">{t("vnikusei.title2")}</span>
+                <span className="block text-xl sm:text-2xl font-bold text-slate-600 mt-1">
+                  {t("vnikusei.title3")}
+                </span>
+              </h2>
+
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+                {t("vnikusei.desc1")}
+                <a
+                  href="https://vietnam-ikuseishuro.com/"
+                  target="_blank"
+                  rel="noopener"
+                  className="text-blue-700 font-bold hover:underline mx-1"
+                >
+                  {t("vnikusei.desc2")}
+                </a>
+                {t("vnikusei.desc3")}
+              </p>
+
+              <div className="flex flex-wrap gap-3 pt-2">
+                <a
+                  href="https://vietnam-ikuseishuro.com/"
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm shadow-xs transition-colors"
+                >
+                  <span>{t("vnikusei.btn1")}</span>
+                  <ExternalLink size={15} />
+                </a>
+                <Link
+                  href={getHref("/contact")}
+                  className="inline-flex items-center justify-center px-6 py-3 rounded-md border border-slate-300 text-slate-800 hover:bg-white font-semibold text-sm transition-colors"
+                >
+                  {t("vnikusei.btn2")}
+                </Link>
+              </div>
+
+              {/* Direct Dofollow Links to VN IKUSEI Core Pages */}
+              <div className="pt-4 border-t border-slate-200/80">
+                <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-2.5">
+                  {locale === "vi"
+                    ? "Chuyên mục chính trên VN IKUSEI"
+                    : locale === "en"
+                    ? "Featured Sections on VN IKUSEI"
+                    : "VN IKUSEI 主要コンテンツ"}
+                </p>
+                <div className="flex flex-wrap gap-2 text-xs">
+                  {[
+                    {
+                      href: "https://vietnam-ikuseishuro.com/candidates",
+                      ja: "登録済み候補者・A4履歴書一覧",
+                      en: "Registered Candidates & A4 CVs",
+                      vi: "Danh mục Ứng viên & CV A4",
+                    },
+                    {
+                      href: "https://vietnam-ikuseishuro.com/statistics",
+                      ja: "全国47都道府県 育成就労統計ハブ",
+                      en: "47-Prefecture Ikusei Shuro Data Hub",
+                      vi: "Trung tâm Thống kê 47 Tỉnh thành",
+                    },
+                    {
+                      href: "https://vietnam-ikuseishuro.com/statistics/reports/ikusei-15-sectors-wage-demand-2026",
+                      ja: "育成就労15分野 賃金相場レポート",
+                      en: "15-Sector Wage & Demand Report",
+                      vi: "Báo cáo Lương & Nhu cầu 15 Ngành",
+                    },
+                  ].map((hub) => (
+                    <a
+                      key={hub.href}
+                      href={hub.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md bg-white border border-slate-200 text-slate-700 hover:border-blue-400 hover:text-blue-700 font-medium transition-colors shadow-2xs"
+                    >
+                      <span>{locale === "vi" ? hub.vi : locale === "en" ? hub.en : hub.ja}</span>
+                      <ExternalLink size={11} className="text-slate-400 shrink-0" />
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div className="md:col-span-6 md:order-1">
+              <div className="bg-white rounded-xl border border-slate-200 p-4 shadow-xs">
+                <div className="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-50">
+                  <Image
+                    src="/vnikusei.png"
+                    alt="VN IKUSEI - Vietnam Ikusei Shuro Portal"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-contain"
+                  />
+                </div>
+                <div className="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-blue-700">
+                    <CheckCircle2 size={14} /> 育成就労15分野・日越連携日本窓口
+                  </span>
+                  <span className="font-mono text-slate-400">vietnam-ikuseishuro.com</span>
                 </div>
               </div>
             </div>

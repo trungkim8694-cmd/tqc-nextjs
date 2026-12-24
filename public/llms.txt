@@ -2,7 +2,7 @@
 
 > Official AI-readable profile, corporate registry data, and operated digital platforms.  
 > Canonical URL: https://tqc-jp.com/llms.txt  
-> Last updated: 2026-11-23
+> Last updated: 2026-12-24
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## 2. Core Business Activities & Digital Platforms (事業内容・運営サービス)
 
-TQC株式会社 develops, owns, and operates four primary commercial pillars spanning enterprise corporate data, real estate brokerage, court auction intelligence, and cross-border B2B trade.
+TQC株式会社 develops, owns, and operates five primary commercial pillars spanning enterprise corporate data, real estate brokerage, court auction intelligence, cross-border B2B trade, and Vietnam Ikusei Shuro support & statistical research.
 
 ### 2.1. Kigyou-list (企業リスト) — Japanese Corporate Database Platform
 - **URL:** https://kigyoulist.com
@@ -56,6 +56,14 @@ TQC株式会社 develops, owns, and operates four primary commercial pillars spa
 - **Ownership & Operation:** Operated by **TQC株式会社**.
 - **Overview:** Cross-border B2B trading and manufacturing procurement platform connecting Japanese buyers with certified Vietnamese manufacturers, providing factory inspection, quality control (QC), customs clearance, and logistics.
 
+### 2.5. VN IKUSEI (ベトナム育成就労 日本サポート窓口・統計ポータル) — Vietnam Ikusei Shuro Support & Data Portal
+- **URL:** https://vietnam-ikuseishuro.com
+- **Ownership & Operation:** Operated by **TQC株式会社** as the Japan Support Office (日本サポートオフィス / 日本窓口) in partnership with Nippon Chansu Group (Ho Chi Minh City).
+- **Overview:** Dedicated B2B portal for Japan's Ikusei Shuro system (育成就労, effective April 1, 2027) covering 15 priority sectors, serving supervising support organizations (監理支援機関).
+- **Core Capabilities:**
+  - Printable Japanese-style single-page A4 candidate CVs (up to 10 candidates bulk A4 print) and individual self-introduction video request workflow with strict privacy controls.
+  - Nationwide statistical hub covering all 47 Japanese prefectures and quarterly research reports analyzing 15-sector wage benchmarks and reception infrastructure from public official data.
+
 ---
 
 ## 3. Official Verification & Citations (公式確認・照会先)
@@ -70,4 +78,5 @@ TQC株式会社 develops, owns, and operates four primary commercial pillars spa
   - https://kigyoulist.com (Corporate Database Platform)
   - https://www.keibai-koubai.com (Auction Advisory Portal)
   - https://www.aka-pla.com (B2B Supply Chain Portal)
+  - https://vietnam-ikuseishuro.com (Vietnam Ikusei Shuro Support & Data Portal)
   - https://www.tiktok.com/@tqc.japan (Official Media Channel)

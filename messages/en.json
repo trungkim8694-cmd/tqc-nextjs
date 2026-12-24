@@ -39,7 +39,7 @@
     "hours": "Business Hours",
     "hoursVal": "9:00 - 18:00 (Closed Wed & Sun)",
     "business": "Business Activities",
-    "businessVal": "1. Development and operation of the Japanese Corporate Database Platform \"Kigyou-list\" (https://kigyoulist.com), aggregating official data of approximately 5 million entities nationwide from government open sources (gBizINFO, Hello Work, Invoice registry) for B2B search, automated customer list export, and company outreach automation\n2. Residential real estate brokerage & property management for international residents in Japan (T-Homes)\n3. Japanese court auction and public auction real estate research, legal due diligence, and bidding advisory (Keibai-Koubai)\n4. Cross-border Japan-Vietnam B2B supply chain procurement and manufacturing matching (Aka-pla)"
+    "businessVal": "1. Development and operation of the Japanese Corporate Database Platform \"Kigyou-list\" (https://kigyoulist.com), aggregating official data of approximately 5 million entities nationwide from government open sources (gBizINFO, Hello Work, Invoice registry) for B2B search, automated customer list export, and company outreach automation\n2. Residential real estate brokerage & property management for international residents in Japan (T-Homes)\n3. Japanese court auction and public auction real estate research, legal due diligence, and bidding advisory (Keibai-Koubai)\n4. Cross-border Japan-Vietnam B2B supply chain procurement and manufacturing matching (Aka-pla)\n5. Operation of the Japan support office & statistical data portal \"VN IKUSEI\" (https://vietnam-ikuseishuro.com) for the Ikusei Shuro system (effective April 2027, 15 priority sectors), supporting supervising support organizations (監理支援機関) with Ho Chi Minh City training coordination"
   },
   "ContactPage": {
     "title": "CONTACT US",
@@ -118,6 +118,17 @@
       "btn1": "Visit Aka-pla",
       "btn2": "Service Details",
       "floatingBadge": "GLOBAL B2B"
+    },
+    "vnikusei": {
+      "badge": "Ikusei Shuro 15 Sectors (Effective Apr 2027) • Japan-Vietnam Desk",
+      "title1": "For Supervising Support Organizations",
+      "title2": "Vietnam Ikusei Shuro Support Portal",
+      "title3": "HCMC training coordination, A4 Japanese CVs & 47-prefecture data",
+      "desc1": "Operated by TQC Co., Ltd. as the Japan support office for the Ikusei Shuro framework (15 priority sectors, effective April 2027), ",
+      "desc2": "VN IKUSEI (Vietnam Ikusei Shuro Portal)",
+      "desc3": " coordinates with our training center partner in Ho Chi Minh City to provide supervising support organizations (監理支援機関) with printable Japanese-style A4 CVs, individual self-introduction video requests, and open wage & reception statistics across all 47 prefectures.",
+      "btn1": "Visit VN IKUSEI Official Site",
+      "btn2": "Contact Us"
     },
     "testimonials": {
       "title": "Client Testimonials",

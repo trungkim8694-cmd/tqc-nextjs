@@ -234,6 +234,22 @@ export default function ContactPage() {
                               ? "Cross-border Japan-Vietnam B2B supply chain procurement & manufacturing matching (Aka-pla)"
                               : "日越B2Bサプライチェーン構築および調達・製造マッチング支援（Aka-pla）"}
                           </p>
+                          <p>
+                            5. {locale === "vi"
+                              ? "Vận hành Văn phòng hỗ trợ tại Nhật Bản & Cổng dữ liệu thống kê chế độ Ikusei Shuro (15 lĩnh vực, hiệu lực 04/2027) cho tổ chức 監理支援機関: "
+                              : locale === "en"
+                              ? "Japan support office & statistical portal for the Ikusei Shuro system (15 priority sectors, effective Apr 2027) serving supervising support organizations (監理支援機関): "
+                              : "育成就労制度（2027年4月施行・対象15分野）向け ベトナム人材連携・日本サポート窓口および統計情報ポータル（監理支援機関様向け）："}
+                            <a
+                              href="https://vietnam-ikuseishuro.com/"
+                              target="_blank"
+                              rel="noopener"
+                              className="text-blue-700 hover:underline font-bold inline-flex items-center gap-1 ml-1"
+                            >
+                              <span>VN IKUSEI (https://vietnam-ikuseishuro.com)</span>
+                              <ExternalLink size={12} />
+                            </a>
+                          </p>
                         </div>
                       </div>
                     </td>

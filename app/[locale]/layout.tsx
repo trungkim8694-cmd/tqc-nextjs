@@ -111,6 +111,7 @@ export default async function RootLayout({
           "https://kigyoulist.com/ja",
           "https://www.keibai-koubai.com",
           "https://www.aka-pla.com",
+          "https://vietnam-ikuseishuro.com",
           "https://www.tiktok.com/@tqc.japan"
         ],
         "owns": [
@@ -143,6 +144,20 @@ export default async function RootLayout({
             "publisher": {
               "@id": "https://tqc-jp.com/#organization"
             }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://vietnam-ikuseishuro.com/#website",
+            "name": "VN IKUSEI（ベトナム育成就労 日本サポート窓口・統計ポータル）",
+            "url": "https://vietnam-ikuseishuro.com/",
+            "inLanguage": "ja",
+            "description": "2027年4月施行の育成就労制度（対象15分野）に対応したベトナム人材連携・日本サポート窓口および全国47都道府県の受入統計・賃金データポータル。監理支援機関様向けに日本式A4履歴書・自己紹介動画リクエスト窓口を提供。",
+            "creator": {
+              "@id": "https://tqc-jp.com/#organization"
+            },
+            "publisher": {
+              "@id": "https://tqc-jp.com/#organization"
+            }
           }
         ],
         "makesOffer": [
@@ -158,6 +173,13 @@ export default async function RootLayout({
             "itemOffered": {
               "@type": "Dataset",
               "@id": "https://kigyoulist.com/#dataset"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "WebSite",
+              "@id": "https://vietnam-ikuseishuro.com/#website"
             }
           }
         ]
@@ -275,10 +297,10 @@ export default async function RootLayout({
 
                   <p className="text-xs text-slate-600 leading-relaxed">
                     {locale === "vi"
-                      ? "Doanh nghiệp cung cấp giải pháp toàn diện: Môi giới BĐS Nhật Bản cho người nước ngoài (T-Homes), Cổng thông tin Đấu giá BĐS (Keibai-Koubai), Chuỗi cung ứng B2B Nhật-Việt (Aka-pla) và Dữ liệu doanh nghiệp (Kigyoulist)."
+                      ? "Doanh nghiệp cung cấp giải pháp toàn diện: Môi giới BĐS Nhật Bản cho người nước ngoài (T-Homes), Cổng thông tin Đấu giá BĐS (Keibai-Koubai), Chuỗi cung ứng B2B Nhật-Việt (Aka-pla), Dữ liệu doanh nghiệp (Kigyoulist) và Cổng liên kết nhân lực Ikusei Shuro Việt-Nhật (VN IKUSEI)."
                       : locale === "en"
-                        ? "An integrated solutions provider based in Tokyo, offering foreigner-friendly real estate (T-Homes), court auction advisory (Keibai-Koubai), corporate intelligence (Kigyoulist), and Japan-Vietnam B2B trade (Aka-pla)."
-                        : "日本における外国人向け不動産仲介（T-Homes）、裁判所競売・公売物件ポータル（Keibai-Koubai）、日越B2Bサプライチェーン（Aka-pla）、企業データベース（Kigyoulist）を展開する総合ソリューション企業。"}
+                        ? "An integrated solutions provider based in Tokyo, offering foreigner-friendly real estate (T-Homes), court auction advisory (Keibai-Koubai), corporate intelligence (Kigyoulist), Japan-Vietnam B2B trade (Aka-pla), and the Vietnam Ikusei Shuro support & data portal (VN IKUSEI)."
+                        : "日本における外国人向け不動産仲介（T-Homes）、裁判所競売・公売物件ポータル（Keibai-Koubai）、日越B2Bサプライチェーン（Aka-pla）、企業データベース（Kigyoulist）、ベトナム育成就労サポート窓口・統計ポータル（VN IKUSEI）を展開する総合ソリューション企業。"}
                   </p>
 
                   <div className="pt-2 space-y-2 text-xs text-slate-700 border-t border-slate-200">
@@ -370,6 +392,15 @@ export default async function RootLayout({
                         className="inline-flex items-center gap-1 text-slate-700 hover:text-blue-700 transition-colors font-medium"
                       >
                         <span>aka-pla.com</span>
+                        <ExternalLink size={12} className="text-slate-400" />
+                      </a>
+                      <a
+                        href="https://vietnam-ikuseishuro.com/"
+                        target="_blank"
+                        rel="noopener"
+                        className="inline-flex items-center gap-1 text-slate-700 hover:text-blue-700 transition-colors font-medium"
+                      >
+                        <span>vietnam-ikuseishuro.com</span>
                         <ExternalLink size={12} className="text-slate-400" />
                       </a>
                     </div>
