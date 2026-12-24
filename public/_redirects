@@ -1,7 +1,10 @@
 /t-homes          /ja/t-homes          301
 /keibai-koubai    /ja/keibai-koubai    301
-/b2b-supply       /ja/b2b-supply       301
+/vnjpindex        /ja/vnjpindex        301
+/b2b-supply       /ja/vnjpindex        301
+/ja/b2b-supply    /ja/vnjpindex        301
+/en/b2b-supply    /en/vnjpindex        301
+/vi/b2b-supply    /vi/vnjpindex        301
 /kigyoulist       /ja/kigyoulist       301
 /contact          /ja/contact          301
 /human-resource   /ja/human-resource   301
-

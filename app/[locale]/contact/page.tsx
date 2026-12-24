@@ -229,10 +229,10 @@ export default function ContactPage() {
                           </p>
                           <p>
                             4. {locale === "vi"
-                              ? "Xây dựng Chuỗi cung ứng B2B thương mại và kết nối sản xuất Việt Nam - Nhật Bản (Aka-pla)"
+                              ? "Vận hành Nền tảng Danh bạ Doanh nghiệp & Kết nối Chuỗi cung ứng B2B Việt – Nhật VNJPINDEX (https://vnjpindex.com)"
                               : locale === "en"
-                              ? "Cross-border Japan-Vietnam B2B supply chain procurement & manufacturing matching (Aka-pla)"
-                              : "日越B2Bサプライチェーン構築および調達・製造マッチング支援（Aka-pla）"}
+                              ? "Operation of VNJPINDEX (https://vnjpindex.com), the Japan-Vietnam B2B supplier directory, verified factory database and RFQ platform"
+                              : "日越B2B企業データベース「VNJPINDEX」（https://vnjpindex.com）の運営（ベトナム工場・サプライヤー検索、見積依頼、円建て安心取引サポート）"}
                           </p>
                           <p>
                             5. {locale === "vi"
@@ -355,7 +355,7 @@ export default function ContactPage() {
                     >
                       <option value="T-Homes 不動産">{t("opt1")}</option>
                       <option value="競売・公売物件 (Keibai-Koubai)">{t("opt2")}</option>
-                      <option value="B2B調達 (Aka-pla)">{t("opt3")}</option>
+                      <option value="日越B2B企業DB (VNJPINDEX)">{t("opt3")}</option>
                       <option value="企業データベース (Kigyoulist)">{t("opt4")}</option>
                       <option value="その他">{t("opt5")}</option>
                     </select>

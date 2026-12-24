@@ -1,26 +1,27 @@
 import { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 
+// DEC-066 (Vnjpindex): VNJPINDEX service page — replaces legacy /b2b-supply (Aka-pla), which 301-redirects here.
 export async function generateMetadata({params}: {params: Promise<{locale: string}>}): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({locale, namespace: 'SEO'});
   return {
-    title: t('b2bTitle'),
-    description: t('b2bDesc'),
+    title: t('vnjpindexTitle'),
+    description: t('vnjpindexDesc'),
     openGraph: {
-      title: t('b2bTitle'),
-      description: t('b2bDesc'),
-      url: `https://tqc-jp.com/${locale}/b2b-supply`,
+      title: t('vnjpindexTitle'),
+      description: t('vnjpindexDesc'),
+      url: `https://tqc-jp.com/${locale}/vnjpindex`,
       siteName: locale === 'vi' ? 'Công ty TQC株式会社' : locale === 'en' ? 'TQC Co., Ltd.' : 'TQC株式会社',
       locale: locale,
       type: 'website',
     },
     alternates: {
-      canonical: `https://tqc-jp.com/${locale}/b2b-supply`,
+      canonical: `https://tqc-jp.com/${locale}/vnjpindex`,
       languages: {
-        'ja': 'https://tqc-jp.com/ja/b2b-supply',
-        'en': 'https://tqc-jp.com/en/b2b-supply',
-        'vi': 'https://tqc-jp.com/vi/b2b-supply',
+        'ja': 'https://tqc-jp.com/ja/vnjpindex',
+        'en': 'https://tqc-jp.com/en/vnjpindex',
+        'vi': 'https://tqc-jp.com/vi/vnjpindex',
       },
     },
   };

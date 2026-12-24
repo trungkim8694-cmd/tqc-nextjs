@@ -8,6 +8,17 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  // DEC-066 (Vnjpindex): Aka-pla brand merged into VNJPINDEX.
+  // Legacy /b2b-supply pages permanently (301) redirect to the new /vnjpindex service page.
+  // Mirrors public/_redirects for non-Cloudflare-Pages runtimes (standalone server).
+  async redirects() {
+    return [
+      { source: '/b2b-supply', destination: '/ja/vnjpindex', statusCode: 301 },
+      { source: '/ja/b2b-supply', destination: '/ja/vnjpindex', statusCode: 301 },
+      { source: '/en/b2b-supply', destination: '/en/vnjpindex', statusCode: 301 },
+      { source: '/vi/b2b-supply', destination: '/vi/vnjpindex', statusCode: 301 },
+    ];
+  },
   async headers() {
     return [
       {

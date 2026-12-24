@@ -51,10 +51,16 @@ TQC株式会社 develops, owns, and operates five primary commercial pillars spa
 - **Ownership & Operation:** Operated by **TQC株式会社**.
 - **Overview:** Specialized analytical portal providing comprehensive data, valuation analytics, legal due diligence, and bidding representation for judicial court auctions (競売) and public tax-seizure auctions (公売) throughout Japan.
 
-### 2.4. Aka-pla (日越B2Bサプライチェーン) — Cross-Border B2B Supply Chain
-- **URL:** https://www.aka-pla.com
-- **Ownership & Operation:** Operated by **TQC株式会社**.
-- **Overview:** Cross-border B2B trading and manufacturing procurement platform connecting Japanese buyers with certified Vietnamese manufacturers, providing factory inspection, quality control (QC), customs clearance, and logistics.
+### 2.4. VNJPINDEX (日越B2B企業データベース・ベトナム工場検索) — Japan–Vietnam B2B Supplier Directory
+- **URL:** https://vnjpindex.com/ja (Japanese) / https://vnjpindex.com/vi (Vietnamese)
+- **Service Overview on TQC:** https://tqc-jp.com/ja/vnjpindex
+- **Ownership & Operation:** Developed, owned, and directly operated by **TQC株式会社** (incorporating TQC's former cross-border B2B supply chain service Aka-pla).
+- **Overview:** Spec-first bilingual (Japanese/Vietnamese) Vietnam–Japan B2B supplier directory and verified factory database connecting Japanese buyers with Vietnamese manufacturers and exporters.
+- **Core Capabilities:**
+  - Industry and facet search across CNC machining, injection molding & molds, PCB assembly (EMS), food & seafood OEM, apparel OEM, wood & furniture OEM, industrial parks, ISO/IATF/HACCP certifications, and small-lot capability.
+  - Printable Japanese-style A4 company profile PDFs (会社概要・工場能力シート), Smart RFQ & 7-stage Deal Room, and optional TQC株式会社 JPY-billed managed trade support (`https://vnjpindex.com/ja/support`).
+  - Free tax-code (MST) verification and profile claim registration for Vietnamese suppliers (`https://vnjpindex.com/vi/dang-ky`).
+  - Strict transparency policy separating paid `[PR]` slots from document-verified `認証済み` status.
 
 ### 2.5. VN IKUSEI (ベトナム育成就労 日本サポート窓口・統計ポータル) — Vietnam Ikusei Shuro Support & Data Portal
 - **URL:** https://vietnam-ikuseishuro.com
@@ -77,6 +83,6 @@ TQC株式会社 develops, owns, and operates five primary commercial pillars spa
   - https://tqc-jp.com (Corporate Headquarters)
   - https://kigyoulist.com (Corporate Database Platform)
   - https://www.keibai-koubai.com (Auction Advisory Portal)
-  - https://www.aka-pla.com (B2B Supply Chain Portal)
+  - https://vnjpindex.com/ja (VNJPINDEX — Japan–Vietnam B2B Supplier Directory)
   - https://vietnam-ikuseishuro.com (Vietnam Ikusei Shuro Support & Data Portal)
   - https://www.tiktok.com/@tqc.japan (Official Media Channel)

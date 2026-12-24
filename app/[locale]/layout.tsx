@@ -110,7 +110,7 @@ export default async function RootLayout({
         "sameAs": [
           "https://kigyoulist.com/ja",
           "https://www.keibai-koubai.com",
-          "https://www.aka-pla.com",
+          "https://vnjpindex.com/ja",
           "https://vietnam-ikuseishuro.com",
           "https://www.tiktok.com/@tqc.japan"
         ],
@@ -158,6 +158,21 @@ export default async function RootLayout({
             "publisher": {
               "@id": "https://tqc-jp.com/#organization"
             }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://vnjpindex.com/#website",
+            "name": "VNJPINDEX（日越B2B企業データベース・ベトナム工場検索）",
+            "alternateName": ["VNJP Index", "Aka-pla"],
+            "url": "https://vnjpindex.com/ja",
+            "inLanguage": ["ja", "vi"],
+            "description": "日本企業および在越日系企業の調達担当者向けに、ベトナムの製造・輸出企業を業種・工業団地・認証条件から検索し、見積依頼（RFQ）できる日越B2B企業データベース。広告枠[PR]と認証済みバッジを分離した透明性ポリシーで運営。 / Japan–Vietnam B2B supplier directory and verified factory database operated by TQC Co., Ltd.",
+            "creator": {
+              "@id": "https://tqc-jp.com/#organization"
+            },
+            "publisher": {
+              "@id": "https://tqc-jp.com/#organization"
+            }
           }
         ],
         "makesOffer": [
@@ -181,6 +196,13 @@ export default async function RootLayout({
               "@type": "WebSite",
               "@id": "https://vietnam-ikuseishuro.com/#website"
             }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "WebSite",
+              "@id": "https://vnjpindex.com/#website"
+            }
           }
         ]
       },
@@ -201,6 +223,16 @@ export default async function RootLayout({
           "addressRegion": "東京都",
           "postalCode": "171-0022",
           "addressCountry": "JP"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://tqc-jp.com/#website",
+        "name": "TQC株式会社 (TQC Co., Ltd.)",
+        "url": "https://tqc-jp.com",
+        "inLanguage": ["ja", "en", "vi"],
+        "publisher": {
+          "@id": "https://tqc-jp.com/#organization"
         }
       }
     ]
@@ -297,10 +329,10 @@ export default async function RootLayout({
 
                   <p className="text-xs text-slate-600 leading-relaxed">
                     {locale === "vi"
-                      ? "Doanh nghiệp cung cấp giải pháp toàn diện: Môi giới BĐS Nhật Bản cho người nước ngoài (T-Homes), Cổng thông tin Đấu giá BĐS (Keibai-Koubai), Chuỗi cung ứng B2B Nhật-Việt (Aka-pla), Dữ liệu doanh nghiệp (Kigyoulist) và Cổng liên kết nhân lực Ikusei Shuro Việt-Nhật (VN IKUSEI)."
+                      ? "Doanh nghiệp cung cấp giải pháp toàn diện: Môi giới BĐS Nhật Bản cho người nước ngoài (T-Homes), Cổng thông tin Đấu giá BĐS (Keibai-Koubai), Danh bạ doanh nghiệp & Chuỗi cung ứng B2B Việt–Nhật (VNJPINDEX), Dữ liệu doanh nghiệp (Kigyoulist) và Cổng liên kết nhân lực Ikusei Shuro Việt-Nhật (VN IKUSEI)."
                       : locale === "en"
-                        ? "An integrated solutions provider based in Tokyo, offering foreigner-friendly real estate (T-Homes), court auction advisory (Keibai-Koubai), corporate intelligence (Kigyoulist), Japan-Vietnam B2B trade (Aka-pla), and the Vietnam Ikusei Shuro support & data portal (VN IKUSEI)."
-                        : "日本における外国人向け不動産仲介（T-Homes）、裁判所競売・公売物件ポータル（Keibai-Koubai）、日越B2Bサプライチェーン（Aka-pla）、企業データベース（Kigyoulist）、ベトナム育成就労サポート窓口・統計ポータル（VN IKUSEI）を展開する総合ソリューション企業。"}
+                        ? "An integrated solutions provider based in Tokyo, offering foreigner-friendly real estate (T-Homes), court auction advisory (Keibai-Koubai), corporate intelligence (Kigyoulist), the Japan-Vietnam B2B supplier directory (VNJPINDEX), and the Vietnam Ikusei Shuro support & data portal (VN IKUSEI)."
+                        : "日本における外国人向け不動産仲介（T-Homes）、裁判所競売・公売物件ポータル（Keibai-Koubai）、日越B2B企業データベース（VNJPINDEX）、企業データベース（Kigyoulist）、ベトナム育成就労サポート窓口・統計ポータル（VN IKUSEI）を展開する総合ソリューション企業。"}
                   </p>
 
                   <div className="pt-2 space-y-2 text-xs text-slate-700 border-t border-slate-200">
@@ -348,8 +380,8 @@ export default async function RootLayout({
                       </Link>
                     </li>
                     <li>
-                      <Link href={getHref("/b2b-supply")} className="hover:text-blue-700 transition-colors flex items-center gap-1.5 font-medium">
-                        <span className="text-blue-600">›</span> {tNav("b2bsupply")} (Aka-pla)
+                      <Link href={getHref("/vnjpindex")} className="hover:text-blue-700 transition-colors flex items-center gap-1.5 font-medium">
+                        <span className="text-blue-600">›</span> {tNav("vnjpindex")} (VNJPINDEX)
                       </Link>
                     </li>
                     <li>
@@ -386,12 +418,12 @@ export default async function RootLayout({
                         <ExternalLink size={12} className="text-slate-400" />
                       </a>
                       <a
-                        href="https://www.aka-pla.com/"
+                        href="https://vnjpindex.com/ja"
                         target="_blank"
                         rel="noopener"
                         className="inline-flex items-center gap-1 text-slate-700 hover:text-blue-700 transition-colors font-medium"
                       >
-                        <span>aka-pla.com</span>
+                        <span>vnjpindex.com</span>
                         <ExternalLink size={12} className="text-slate-400" />
                       </a>
                       <a

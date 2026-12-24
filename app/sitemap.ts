@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '',
     '/t-homes',
     '/keibai-koubai',
-    '/b2b-supply',
+    '/vnjpindex',
     '/kigyoulist',
     '/contact',
   ];

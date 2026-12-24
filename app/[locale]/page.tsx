@@ -64,9 +64,9 @@ export default function TQCHomepage() {
       image: "/hero-3.jpg",
       title: t("hero.slide3Title"),
       subTitle: t("hero.slide3Sub"),
-      tag: "B2B SUPPLY CHAIN",
-      ctaHref: "/b2b-supply",
-      ctaText: tNav("b2bsupply"),
+      tag: "JAPAN-VIETNAM B2B",
+      ctaHref: "/vnjpindex",
+      ctaText: tNav("vnjpindex"),
     },
   ];
 
@@ -470,7 +470,7 @@ export default function TQCHomepage() {
         </div>
       </section>
 
-      {/* --- 4. B2B SUPPLY (AKA-PLA) SECTION --- */}
+      {/* --- 4. JAPAN-VIETNAM B2B DIRECTORY (VNJPINDEX, formerly Aka-pla — DEC-066) SECTION --- */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-12 gap-10 items-center">
@@ -481,42 +481,98 @@ export default function TQCHomepage() {
               </div>
 
               <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-                {t("akapla.title1")}{" "}
-                <span className="text-blue-700">{t("akapla.title2")}</span>
+                {t("vnjpindex.title1")}{" "}
+                <span className="text-blue-700">{t("vnjpindex.title2")}</span>
                 <span className="block text-xl sm:text-2xl font-bold text-slate-600 mt-1">
-                  {t("akapla.title3")}
+                  {t("vnjpindex.title3")}
                 </span>
               </h2>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                {t("akapla.desc1")}
+                {t("vnjpindex.desc1")}
                 <a
-                  href="https://www.aka-pla.com/"
+                  href="https://vnjpindex.com/ja"
                   target="_blank"
                   rel="noopener"
                   className="text-blue-700 font-bold hover:underline mx-1"
                 >
-                  {t("akapla.desc2")}
+                  {t("vnjpindex.desc2")}
                 </a>
-                {t("akapla.desc3")}
+                {t("vnjpindex.desc3")}
               </p>
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="https://www.aka-pla.com/"
+                  href="https://vnjpindex.com/ja"
                   target="_blank"
                   rel="noopener"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm shadow-xs transition-colors"
                 >
-                  <span>{t("akapla.btn1")}</span>
+                  <span>{t("vnjpindex.btn1")}</span>
                   <ExternalLink size={15} />
                 </a>
                 <Link
-                  href={getHref("/b2b-supply")}
+                  href={getHref("/vnjpindex")}
                   className="inline-flex items-center justify-center px-6 py-3 rounded-md border border-slate-300 text-slate-800 hover:bg-slate-50 font-semibold text-sm transition-colors"
                 >
-                  {t("akapla.btn2")}
+                  {t("vnjpindex.btn2")}
                 </Link>
+              </div>
+
+              {/* Direct Dofollow Links to VNJPINDEX Core Hubs (/ja only — vnjpindex.com has no /en/ route) */}
+              <div className="pt-4 border-t border-slate-200/80">
+                <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-2.5">
+                  {locale === "vi"
+                    ? "Chuyên mục chính trên VNJPINDEX"
+                    : locale === "en"
+                    ? "Featured Sections on VNJPINDEX (Japanese)"
+                    : "VNJPINDEX 主要コンテンツ"}
+                </p>
+                <div className="flex flex-wrap gap-2 text-xs">
+                  {[
+                    {
+                      href: "https://vnjpindex.com/ja/suppliers",
+                      ja: "業種別ベトナムサプライヤー検索",
+                      en: "Vietnam Suppliers by Industry",
+                      vi: "Nhà cung ứng Việt Nam theo ngành",
+                    },
+                    {
+                      href: "https://vnjpindex.com/ja/suppliers/cnc-machining",
+                      ja: "CNC切削・板金・表面処理",
+                      en: "CNC Machining Suppliers",
+                      vi: "Xưởng gia công CNC",
+                    },
+                    {
+                      href: "https://vnjpindex.com/ja/guides",
+                      ja: "ベトナム調達実務ガイド",
+                      en: "Vietnam Sourcing Guides",
+                      vi: "Cẩm nang thu mua tại Việt Nam",
+                    },
+                    {
+                      href: "https://vnjpindex.com/ja/support",
+                      ja: "安心取引サポート（円建て決済・通訳）",
+                      en: "Managed Trade Support (JPY billing)",
+                      vi: "Bảo trợ giao dịch (thanh toán JPY)",
+                    },
+                    {
+                      href: "https://vnjpindex.com/vi/dang-ky",
+                      ja: "ベトナム企業様向け無料登録",
+                      en: "Free Listing for Vietnamese Companies",
+                      vi: "Đăng ký hồ sơ doanh nghiệp miễn phí",
+                    },
+                  ].map((hub) => (
+                    <a
+                      key={hub.href}
+                      href={hub.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md bg-white border border-slate-200 text-slate-700 hover:border-blue-400 hover:text-blue-700 font-medium transition-colors shadow-2xs"
+                    >
+                      <span>{locale === "vi" ? hub.vi : locale === "en" ? hub.en : hub.ja}</span>
+                      <ExternalLink size={11} className="text-slate-400 shrink-0" />
+                    </a>
+                  ))}
+                </div>
               </div>
             </div>
 
@@ -524,8 +580,8 @@ export default function TQCHomepage() {
               <div className="bg-slate-50 rounded-xl border border-slate-200 p-4 shadow-xs">
                 <div className="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-white">
                   <Image
-                    src="/akapla1.png"
-                    alt="Aka-pla B2B Platform"
+                    src="/vnjpindex.png"
+                    alt="VNJPINDEX 日越B2B企業データベース"
                     fill
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-contain"
@@ -533,9 +589,9 @@ export default function TQCHomepage() {
                 </div>
                 <div className="mt-3 pt-3 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
                   <span className="flex items-center gap-1.5 font-medium text-slate-800">
-                    <CheckCircle2 size={14} /> 日越直結・工場直接調達＆品質検品
+                    <CheckCircle2 size={14} /> ベトナム工場検索・見積依頼（RFQ）
                   </span>
-                  <span className="font-mono text-slate-400">aka-pla.com</span>
+                  <span className="font-mono text-slate-400">vnjpindex.com</span>
                 </div>
               </div>
             </div>

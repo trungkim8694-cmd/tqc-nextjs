@@ -22,7 +22,7 @@ export default function MobileMenu() {
     { name: t("home"), href: "/" },
     { name: t("thomes"), href: "/t-homes" },
     { name: t("keibai"), href: "/keibai-koubai" },
-    { name: t("b2bsupply"), href: "/b2b-supply" },
+    { name: t("vnjpindex"), href: "/vnjpindex" },
     { name: t("kigyoulist"), href: "/kigyoulist" },
     { name: t("contact"), href: "/contact" },
   ];
