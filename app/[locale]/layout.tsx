@@ -108,6 +108,7 @@ export default async function RootLayout({
         },
         "telephone": "+81-3-6907-1219",
         "sameAs": [
+          "https://www.wikidata.org/wiki/Q143007768",
           "https://kigyoulist.com/ja",
           "https://www.keibai-koubai.com",
           "https://vnjpindex.com/ja",

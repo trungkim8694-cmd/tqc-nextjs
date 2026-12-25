@@ -2,7 +2,7 @@
 
 > Official AI-readable profile, corporate registry data, and operated digital platforms.  
 > Canonical URL: https://tqc-jp.com/llms.txt  
-> Last updated: 2026-12-24
+> Last updated: 2026-12-25
 
 ---
 
@@ -12,6 +12,7 @@
 - **English Name:** TQC Co., Ltd.
 - **Vietnamese Name:** Công ty TQC株式会社
 - **Corporate Number (法人番号):** 4-0133-0104-8678 (National Tax Agency / 国税庁指定)
+- **Wikidata Entity:** https://www.wikidata.org/wiki/Q143007768
 - **Headquarters (本社所在地):** 〒171-0022 東京都豊島区南池袋二丁目３３−６ 佐藤ビルディング３Ｆ (Sato Building 3F, 2-33-6 Minami-Ikebukuro, Toshima-ku, Tokyo 171-0022, Japan)
 - **Vietnam Office (ベトナム支社):** P3-17, Vinhomes Ocean Park 1, Gia Lam, Hanoi, Vietnam
 - **Representative Director (代表取締役):** 栗本 賢之 (Masayuki Kurimoto)
